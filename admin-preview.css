@@ -1,0 +1,20 @@
+body {
+  font-family: "Inter", "Noto Sans Bengali", sans-serif;
+  color: #111111;
+  line-height: 1.6;
+  padding: 1.25rem;
+}
+h1, h2, h3 {
+  font-family: "Merriweather", "Noto Serif Bengali", serif;
+  color: #111111;
+}
+.preview-badge {
+  display: inline-block;
+  background: #c8102e;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 3px 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <title>Admin CMS — SFI Cooch Behar District Committee</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
+  <link href="./config.yml" type="text/yaml" rel="cms-config-url">
+  <style>
+    body { margin: 0; font-family: "Inter", "Noto Sans Bengali", sans-serif; }
+    .cms-setup-banner {
+      background: #111111;
+      color: #f0f0f0;
+      padding: 8px 16px;
+      font-size: 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      border-bottom: 2px solid #c8102e;
+    }
+    .cms-setup-banner a { color: #ff8c9b; font-weight: 700; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="cms-setup-banner">
+    <span><strong>SFI Cooch Behar CMS</strong> — Powered by Decap CMS &amp; GitHub (Real Publishing Backend)</span>
+    <a href="../index.html">← Back to Website</a>
+  </div>
+  <script src="https://unpkg.com/decap-cms@^3.0.0/dist/decap-cms.js"></script>
+  <script>
+    if (window.CMS) {
+      window.CMS.registerPreviewStyle("../assets/css/admin-preview.css");
+    }
+  </script>
+</body>
+</html>
